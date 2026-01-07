@@ -5,16 +5,7 @@
   "author": {
     "name": "Michael Brown"
   },
-  "homepage": "https://github.com/anthropics/metamanager-plugin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/anthropics/metamanager-plugin"
-  },
-  "license": "MIT",
-  "capabilities": {
-    "hooks": ["PreToolUse"],
-    "agents": ["orchestrator", "planner", "executor"],
-    "skills": ["dependency-analysis", "conflict-resolution", "execution-planning"],
-    "commands": ["analyze", "plan", "resolve", "visualize", "delegate"]
-  }
+  "homepage": "https://github.com/slapglif/metamanager-plugin",
+  "repository": "https://github.com/slapglif/metamanager-plugin.git",
+  "license": "MIT"
 }
